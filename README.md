@@ -7,7 +7,7 @@ I am a certified Programming and Graphic Design professional (AUC), specialized 
 
 ## 📱 Featured Applications
 
-### 🏥 [Fit Alarm](https://play.google.com/store/apps/details?id=com.emadprog.medalarm)
+### 🏥 [Fit Alarm](https://play.google.com/store/apps/details?id=com.mycompany.medalarmpro&pcampaignid=web_share)
 *   **Description**: A comprehensive medication reminder and health tracking tool published on Google Play.
 *   **Tech Stack**: Flutter Native, Firebase, Local Storage.
 
