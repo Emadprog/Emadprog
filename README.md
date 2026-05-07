@@ -13,14 +13,15 @@ I am a certified Programming and Graphic Design professional (AUC), specialized 
 * **Tech Stack**: Flutter Native, Gemini AI, Replicate APIs.
 * **Status**: [🚀 Live on Google Play](https://play.google.com/store/apps/details?id=com.mycompany.picperfect)
 
+### 🎙️ [Voxify AI Pro](https://play.google.com/store/apps/details?id=com.mycompany.voicereader)
+* **Description**: A multilingual voice reader and smart document extraction tool.
+* **Features**: Custom text-to-speech engine and live news stream integration.
+* **Status**: [🚀 Live on Google Play](https://play.google.com/store/apps/details?id=com.mycompany.voicereader)
+
 ### 🏥 [Fit Alarm](https://play.google.com/store/apps/details?id=com.mycompany.medalarmpro)
 * **Description**: A comprehensive medication reminder and health tracking tool.
 * **Tech Stack**: Flutter Native, Firebase, Local Notifications, and Secure Storage.
 * **Status**: [🚀 Live on Google Play](https://play.google.com/store/apps/details?id=com.mycompany.medalarmpro)
-
-### 🎙️ Voxify AI Pro
-* **Description**: A multilingual voice reader and smart document extraction tool.
-* **Features**: Custom text-to-speech engine and live news stream integration.
 
 ### 🩺 Bio Stat
 * **Description**: Offline health tracking app for blood pressure and heart rate monitoring with local data history.
@@ -37,6 +38,4 @@ I am a certified Programming and Graphic Design professional (AUC), specialized 
 
 ## 📫 Connect with Me
 * **Direct Call (Egypt)**: [+20 100 634 8485](tel:+201006348485) 🇪🇬
-* **WhatsApp (UAE)**: [+971 55 580 1405](https://wa.me/971555801405) 🇦🇪
-* **Email**: [engineer_mys@hotmail.com](mailto:engineer_mys@hotmail.com)
-* **Location**: Cairo, Egypt | 17 Years UAE Corporate Experience
+* **WhatsApp (UAE)**: [+971
