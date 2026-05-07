@@ -1,3 +1,4 @@
+Hi there! I'm Emad Hamdy 👋
 Senior Flutter & Full-Stack Developer | 18+ Years of Expertise
 I am a certified Programming and Graphic Design professional (AUC), specialized in building high-performance mobile applications using Flutter Native and Firebase. I focus on creating seamless UI/UX and scalable backend architectures.
 
@@ -9,14 +10,14 @@ Features: 4K upscaling, instant background removal, and smart media enhancement.
 
 Tech Stack: Flutter Native, Gemini AI, Replicate APIs.
 
-Status: Live on Google Play
+Status: 🚀 Live on Google Play
 
 🏥 Fit Alarm
 Description: A comprehensive medication reminder and health tracking tool.
 
 Tech Stack: Flutter Native, Firebase, Local Notifications, and Secure Storage.
 
-Status: Live on Google Play
+Status: 🚀 Live on Google Play
 
 🎙️ Voxify AI Pro
 Description: A multilingual voice reader and smart document extraction tool.
