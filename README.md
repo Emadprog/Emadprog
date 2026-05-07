@@ -1,46 +1,42 @@
-Hi there! I'm Emad Hamdy 👋
-Senior Flutter & Full-Stack Developer | 18+ Years of Expertise
-I am a certified Programming and Graphic Design professional (AUC), specialized in building high-performance mobile applications using Flutter Native and Firebase. I focus on creating seamless UI/UX and scalable backend architectures.
+# Hi there! I'm Emad Hamdy 👋
+### Senior Flutter & Full-Stack Developer | 18+ Years of Expertise
 
-📱 Featured Applications (Live on Google Play)
-🎨 Pic Perfect AI
-Description: A professional AI-powered platform for high-end image and video processing.
+I am a certified Programming and Graphic Design professional (AUC), specialized in building high-performance mobile applications using **Flutter Native** and **Firebase**. I focus on creating seamless UI/UX and scalable backend architectures.
 
-Features: 4K upscaling, instant background removal, and smart media enhancement.
+---
 
-Tech Stack: Flutter Native, Gemini AI, Replicate APIs.
+## 📱 Featured Applications (Live on Google Play)
 
-Status: 🚀 Live on Google Play
+### 🎨 [Pic Perfect AI](https://play.google.com/store/apps/details?id=com.mycompany.picperfect)
+* **Description**: A professional AI-powered platform for high-end image and video processing.
+* **Features**: 4K upscaling, instant background removal, and smart media enhancement.
+* **Tech Stack**: Flutter Native, Gemini AI, Replicate APIs.
+* **Status**: [🚀 Live on Google Play](https://play.google.com/store/apps/details?id=com.mycompany.picperfect)
 
-🏥 Fit Alarm
-Description: A comprehensive medication reminder and health tracking tool.
+### 🏥 [Fit Alarm](https://play.google.com/store/apps/details?id=com.mycompany.medalarmpro)
+* **Description**: A comprehensive medication reminder and health tracking tool.
+* **Tech Stack**: Flutter Native, Firebase, Local Notifications, and Secure Storage.
+* **Status**: [🚀 Live on Google Play](https://play.google.com/store/apps/details?id=com.mycompany.medalarmpro)
 
-Tech Stack: Flutter Native, Firebase, Local Notifications, and Secure Storage.
+### 🎙️ Voxify AI Pro
+* **Description**: A multilingual voice reader and smart document extraction tool.
+* **Features**: Custom text-to-speech engine and live news stream integration.
 
-Status: 🚀 Live on Google Play
+### 🩺 Bio Stat
+* **Description**: Offline health tracking app for blood pressure and heart rate monitoring with local data history.
 
-🎙️ Voxify AI Pro
-Description: A multilingual voice reader and smart document extraction tool.
+---
 
-Features: Custom text-to-speech engine and live news stream integration.
+## 🛠️ Technical Expertise
+* **Mobile**: Flutter Native (Expert), Dart, FlutterFlow (Rapid Prototyping).
+* **Backend**: Firebase (Firestore, Auth, Cloud Functions), Python (Django/Flask), REST APIs.
+* **Design**: Adobe Photoshop & Illustrator (Certified Digital Designer), UI/UX Specialist.
+* **Marketplaces**: Published Author on CodeCanyon, Gumroad, and UI8.
 
-🩺 Bio Stat
-Description: Offline health tracking app for blood pressure and heart rate monitoring with local data history.
+---
 
-🛠️ Technical Expertise
-Mobile: Flutter Native (Expert), Dart, FlutterFlow (Rapid Prototyping).
-
-Backend: Firebase (Firestore, Auth, Cloud Functions), Python (Django/Flask), REST APIs.
-
-Design: Adobe Photoshop & Illustrator (Certified Digital Designer), UI/UX Specialist.
-
-Marketplaces: Published Author on CodeCanyon, Gumroad, and UI8.
-
-📫 Connect with Me
-Direct Call (Egypt): +20 100 634 8485 🇪🇬
-
-WhatsApp (UAE): +971 55 580 1405 🇦🇪
-
-Email: engineer_mys@hotmail.com
-
-Location: Cairo, Egypt | 17 Years UAE Corporate Experience
+## 📫 Connect with Me
+* **Direct Call (Egypt)**: [+20 100 634 8485](tel:+201006348485) 🇪🇬
+* **WhatsApp (UAE)**: [+971 55 580 1405](https://wa.me/971555801405) 🇦🇪
+* **Email**: [engineer_mys@hotmail.com](mailto:engineer_mys@hotmail.com)
+* **Location**: Cairo, Egypt | 17 Years UAE Corporate Experience
