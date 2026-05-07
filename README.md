@@ -1,37 +1,45 @@
-# Hi there! I'm Emad Hamdy 👋
-### Senior Flutter & Full-Stack Developer | 12+ Years of Experience
+Senior Flutter & Full-Stack Developer | 18+ Years of Expertise
+I am a certified Programming and Graphic Design professional (AUC), specialized in building high-performance mobile applications using Flutter Native and Firebase. I focus on creating seamless UI/UX and scalable backend architectures.
 
-I am a certified Programming and Graphic Design professional (AUC), specialized in building high-performance mobile applications using **Flutter Native** and **Firebase**. I focus on creating seamless UI/UX and scalable backend architectures.
+📱 Featured Applications (Live on Google Play)
+🎨 Pic Perfect AI
+Description: A professional AI-powered platform for high-end image and video processing.
 
----
+Features: 4K upscaling, instant background removal, and smart media enhancement.
 
-## 📱 Featured Applications
+Tech Stack: Flutter Native, Gemini AI, Replicate APIs.
 
-### 🏥 [Fit Alarm](https://play.google.com/store/apps/details?id=com.mycompany.medalarmpro&pcampaignid=web_share)
-*   **Description**: A comprehensive medication reminder and health tracking tool published on Google Play.
-*   **Tech Stack**: Flutter Native, Firebase, Local Storage.
+Status: Live on Google Play
 
-### 🎙️ Voxify AI Pro
-*   **Description**: A multilingual voice reader and text extraction tool.
-*   **Features**: Custom text-to-speech engine and news updates.
+🏥 Fit Alarm
+Description: A comprehensive medication reminder and health tracking tool.
 
-### 🎨 Pic Perfect AI
-*   **Description**: Ecosystem for AI-powered image/video processing (4K upscaling, background removal).
-*   **Tech**: Integrated with Gemini and Replicate APIs.
+Tech Stack: Flutter Native, Firebase, Local Notifications, and Secure Storage.
 
-### 🩺 Bio Stat
-*   **Description**: Health tracking app for blood pressure and heart rate monitoring using local storage.
+Status: Live on Google Play
 
----
+🎙️ Voxify AI Pro
+Description: A multilingual voice reader and smart document extraction tool.
 
-## 🛠️ Technical Expertise
-*   **Frontend**: Flutter Native (Expert), Adobe UI/UX Design.
-*   **Backend**: Firebase (Firestore, Auth, Cloud Functions), Python (Django/Flask).
-*   **Marketplaces**: Active contributor on CodeCanyon and Gumroad.
+Features: Custom text-to-speech engine and live news stream integration.
 
----
+🩺 Bio Stat
+Description: Offline health tracking app for blood pressure and heart rate monitoring with local data history.
 
-## 📫 Connect with Me
-*   **WhatsApp**: [+971 55 580 1405](https://wa.me/971555801405)
-*   **Email**: engineer_mys@hotmail.com
-*   **Location**: Cairo, Egypt
+🛠️ Technical Expertise
+Mobile: Flutter Native (Expert), Dart, FlutterFlow (Rapid Prototyping).
+
+Backend: Firebase (Firestore, Auth, Cloud Functions), Python (Django/Flask), REST APIs.
+
+Design: Adobe Photoshop & Illustrator (Certified Digital Designer), UI/UX Specialist.
+
+Marketplaces: Published Author on CodeCanyon, Gumroad, and UI8.
+
+📫 Connect with Me
+Direct Call (Egypt): +20 100 634 8485 🇪🇬
+
+WhatsApp (UAE): +971 55 580 1405 🇦🇪
+
+Email: engineer_mys@hotmail.com
+
+Location: Cairo, Egypt | 17 Years UAE Corporate Experience
