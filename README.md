@@ -27,13 +27,6 @@ I am a certified Programming and Graphic Design professional (AUC), specialized 
 - **Tech Stack:** Flutter, FlutterFlow, Firebase, Replicate, Creatomate, Flux.
 - **Status:** 🚀 [Live on Google Play](https://play.google.com/store/apps/details?id=com.emadtech.clippilotai&pcampaignid=web_share )
 
-### 🎬 ClipPilot AI
-
-- **Description:** AI-powered video generation application for creating cinematic short-form videos.
-- **Features:** AI script generation, text-to-speech, AI images, captions, music, and automated video scenes.
-- **Tech Stack:** Flutter, FlutterFlow, Firebase, Replicate, Creatomate, Flux.
-- **Status:** 🚀 [Live on Google Play](ضع رابط Google Play هنا)
-
 ### 🎨 [Pic Perfect AI](https://play.google.com/store/apps/details?id=com.mycompany.picperfect)
 * **Description**: A professional AI-powered platform for high-end image and video processing.
 * **Features**: 4K upscaling, instant background removal, and smart media enhancement.
